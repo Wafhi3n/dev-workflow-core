@@ -1,5 +1,4 @@
 {
-  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "dev-workflow-core",
   "description": "Workflow guardrails for Claude Code, on any project and in any language.",
   "owner": {

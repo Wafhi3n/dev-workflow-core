@@ -4,6 +4,13 @@ The `version` in `.claude-plugin/plugin.json` goes up with every release: Claude
 installed plugin by its version, so an update that keeps the same number may never reach people
 who already installed it.
 
+## 2.0.2 - 2026-12-17
+
+- The plugin gets a marketplace icon (`.claude-plugin/icon.png`): `claude plugin validate`
+  was warning about its absence. Nothing changes in the code.
+- The dead `$schema` URL is dropped from `marketplace.json`: it pointed at a page that
+  answers 404 and no validator reads it.
+
 ## 2.0.1 - 2026-11-03
 
 - The plugin has its own repository and marketplace, `Wafhi3n/dev-workflow-core`. It used to live
